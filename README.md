@@ -8,7 +8,7 @@
 
 # Introduction
 
-A robust Node.js / TypeScript SDK for interacting with the Hypersender Api.
+A robust Node.js / TypeScript SDK for interacting with the [Hypersender](https://hypersender.com/en) WhatsApp API, SMS API and OTP API.
 
 # Installation
 
