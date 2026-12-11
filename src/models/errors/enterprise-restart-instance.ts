@@ -75,10 +75,12 @@ export const InternalServerError$inboundSchema: z.ZodMiniType<
       body$: z.string(),
     }),
     z.transform((v) => {
-      return new InternalServerError(v, {
-        request: v.request$,
-        response: v.response$,
-        body: v.body$,
+      const { request$, response$, body$, ...data } = v;
+
+      return new InternalServerError(data, {
+        request: request$,
+        response: response$,
+        body: body$,
       });
     }),
   )
@@ -96,10 +98,12 @@ export const EnterpriseRestartInstanceTooManyRequestsError$inboundSchema:
           body$: z.string(),
         }),
         z.transform((v) => {
-          return new EnterpriseRestartInstanceTooManyRequestsError(v, {
-            request: v.request$,
-            response: v.response$,
-            body: v.body$,
+          const { request$, response$, body$, ...data } = v;
+
+          return new EnterpriseRestartInstanceTooManyRequestsError(data, {
+            request: request$,
+            response: response$,
+            body: body$,
           });
         }),
       )

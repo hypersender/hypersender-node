@@ -32,3 +32,37 @@ actions:
   - target: $.paths.*.*.parameters[?(@.name == 'whatsappInstanceId' || @.name == 'smsInstanceId' || @.name == 'otpInstanceId')]
     update:
       x-speakeasy-globals-hidden: true
+
+  # The API rejects request-code without these flags. Defaults let callers leave them out.
+  - target: $.components.schemas.RequestCodeRequest.properties.useNumber
+    update:
+      default: true
+  - target: $.components.schemas.RequestCodeRequest.properties.useLetter
+    update:
+      default: false
+  - target: $.components.schemas.RequestCodeRequest.properties.allCapital
+    update:
+      default: false
+  # generate-link needs the expiry and all four messages; callers only have to set name and callbacks.
+  - target: $.components.schemas.GenerateLinkRequest.properties.expires
+    update:
+      default: 1800
+  - target: $.components.schemas.GenerateLinkRequest.properties.message.properties.prompt
+    update:
+      default: Send me my login link
+  - target: $.components.schemas.GenerateLinkRequest.properties.message.properties.success
+    update:
+      default: "Here is your link: {link}"
+  - target: $.components.schemas.GenerateLinkRequest.properties.message.properties.failed
+    update:
+      default: Login failed, please try again later.
+  - target: $.components.schemas.GenerateLinkRequest.properties.message.properties.expired
+    update:
+      default: This link has expired. Please request another one.
+  - target: $.components.schemas.GenerateLinkRequest.properties.message
+    update:
+      default:
+        prompt: Send me my login link
+        success: "Here is your link: {link}"
+        failed: Login failed, please try again later.
+        expired: This link has expired. Please request another one.

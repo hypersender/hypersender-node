@@ -12,6 +12,8 @@
 
 Generate an OTP code and queue the message to the provided chatId.
 
+`name` is required. `useNumber`, `useLetter` and `allCapital` default to `true`, `false` and `false`.
+
 ### Example Usage: request
 
 <!-- UsageSnippet language="typescript" operationID="otp-requestCode" method="post" path="/otp/v2/{otpInstanceId}/request-code" example="request" -->
@@ -294,7 +296,9 @@ run();
 
 ## generateLink
 
-Generate an OTP link for the chat; returns a short code and a whatsapp link template.
+Generate a WhatsApp OTP link. Whoever sends the prefilled message to your instance gets a verification link, and the success callback receives their phone number.
+
+`name` and both `callback` URLs are required. `expires` defaults to 1800 seconds, and any `message` text you leave out gets a default, so `message: {}` is enough.
 
 ### Example Usage: request
 
@@ -311,7 +315,6 @@ const hypersenderClient = new HypersenderClient({
 
 async function run() {
   const result = await hypersenderClient.otp.generateLink({
-    chatId: "20123456789@c.us",
     expires: 1800,
     name: "Hypersender",
     message: {
@@ -351,7 +354,6 @@ const hypersenderClient = new HypersenderClientCore({
 
 async function run() {
   const res = await otpGenerateLink(hypersenderClient, {
-    chatId: "20123456789@c.us",
     expires: 1800,
     name: "Hypersender",
     message: {

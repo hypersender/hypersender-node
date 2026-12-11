@@ -92,14 +92,15 @@ export const ErrorT$inboundSchema: z.ZodMiniType<ErrorT, unknown> =
         body$: z.string(),
       }),
       z.transform((v) => {
-        const remapped = remap$(v, {
+        const { request$, response$, body$, ...data } = v;
+        const remapped = remap$(data, {
           "error_code": "errorCode",
         });
 
         return new ErrorT(remapped, {
-          request: v.request$,
-          response: v.response$,
-          body: v.body$,
+          request: request$,
+          response: response$,
+          body: body$,
         });
       }),
     )

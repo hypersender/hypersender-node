@@ -2,13 +2,13 @@ lockVersion: 2.0.0
 id: 85484c9c-2bde-4fca-b1bf-2bfcacf1f91b
 management:
   docVersion: 2.0.0
-  speakeasyVersion: 1.811.0
-  generationVersion: 2.968.1
-  releaseVersion: 1.0.1
+  speakeasyVersion: 1.814.2
+  generationVersion: 2.970.2
+  releaseVersion: 1.0.2
 persistentEdits:
-  generation_id: 0342d0ad-24a1-4e68-9574-10af5e84e699
-  pristine_commit_hash: ca6187ded930b7976792c49246d72532f29f9204
-  pristine_tree_hash: b8a608a6cff5ac5261af0c63e34b9df69b83e401
+  generation_id: 1099b5eb-463b-436d-ae6d-f3ba698988ed
+  pristine_commit_hash: 9965468ceeb8402703e6a60fb16f3fc5cf05905a
+  pristine_tree_hash: f750058a0275e2a26d675b310e082741d8b0d35a
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -78,8 +78,8 @@ trackedFiles:
     pristine_git_object: 03a5d791ad54d14af7602cae073143e5320cf522
   docs/models/callback.md:
     id: ddbeb3fa1d60
-    last_write_checksum: sha1:f21090fcf9f124c6ba9fd7146b8a57090fd93ba2
-    pristine_git_object: f1a48631d933e808d5089c2e2598f2a268878680
+    last_write_checksum: sha1:cc19803ed41dbb578ac5bc71e875cbef5356c3f1
+    pristine_git_object: 6592ac902639dba92a9b483ee480695602054cf5
   docs/models/channel.md:
     id: 198e8dc7e370
     last_write_checksum: sha1:e42b998f41c22f69e30ec6f67566dc28f54707d6
@@ -166,16 +166,16 @@ trackedFiles:
     pristine_git_object: 6716140d28e17336a14a9523875418d0110107ba
   docs/models/generate-link-request-message.md:
     id: 0ce052e2e879
-    last_write_checksum: sha1:914879e22ed1bb43dbde20a76593d3da9a6eb846
-    pristine_git_object: 09e9c69fbce6391a65c7fcf12bd7a2b33db52abe
+    last_write_checksum: sha1:6bfbd82426b8262e72a3ca908b6f8583faa8ce0a
+    pristine_git_object: 72839e9161fc4a5ac7f6a68d093cf73900cd7dbf
   docs/models/generate-link-request.md:
     id: 101ee3ff337a
-    last_write_checksum: sha1:a3b32ce01b02b9ddd89415b296c4ca964e6b7061
-    pristine_git_object: d354a096d3bf2fbf5f55a3e6d5c3eeb2545d60ff
+    last_write_checksum: sha1:a75f32f30bb64f275140f6a6f74d218a3a1433ee
+    pristine_git_object: 86fd340b7c5208d818595bba0a7a182ee0bc763a
   docs/models/generate-link-response-data.md:
     id: fb5ee430f07f
-    last_write_checksum: sha1:2f244f490b885ecbae404150cfb02c436df31971
-    pristine_git_object: 6a9f9603f6917cc42702c758dc02f159a7d6d76d
+    last_write_checksum: sha1:11340e9d617186842229f76c205b6cd007f92ffd
+    pristine_git_object: 2c4dd55e537fd7b1947cb752c4be08a2f7f6cc98
   docs/models/generate-link-response.md:
     id: cb6f08d0d625
     last_write_checksum: sha1:4970458cac837396217fef6a0f2744e331a44729
@@ -810,12 +810,12 @@ trackedFiles:
     pristine_git_object: dd4490458e6869d2f197ca51c313248ad90453cc
   docs/models/request-code-request.md:
     id: 18ed6b271802
-    last_write_checksum: sha1:a9965d7530c78b1e6404d49aa608a0825172b65d
-    pristine_git_object: da2156aef6fe6172f6fda75b71cd305875b584c3
+    last_write_checksum: sha1:bf0044bf1653dba54c638ce5e1469de08c5fb879
+    pristine_git_object: cf547beb90e99f0a2e1f79d3b9d4b4e2ed9cbb29
   docs/models/request-code-response-data.md:
     id: 29c18bdd5211
-    last_write_checksum: sha1:0f7efe681fb842b6c5d528e09ed9c873c31256c3
-    pristine_git_object: edf997e711a8a0380cb5279c128546dad19acb00
+    last_write_checksum: sha1:da0b0a3bccd947413b290c797dccbd08246c36cd
+    pristine_git_object: 73a947a020c90ce00b2c8dd239adaf2eeba44263
   docs/models/request-code-response.md:
     id: ecfd1de02101
     last_write_checksum: sha1:90a4b316299b72151efc533c38d697de08eee87d
@@ -906,8 +906,8 @@ trackedFiles:
     pristine_git_object: f6f99ec5a2b9cd962f514ae5252cf4bc5168eb3f
   docs/models/validate-code-response-data.md:
     id: e986f262c7ef
-    last_write_checksum: sha1:96d630d9d70b325382af41a3139948d111bf9bb1
-    pristine_git_object: b9ecc536b333947f6c4543589d8fc693830ca6a7
+    last_write_checksum: sha1:5be69fce0281a3b0fbb62bedc5f8ce96c0ce6d98
+    pristine_git_object: 750cedb6fd958f0ec20cc839c59344b61686943f
   docs/models/validate-code-response.md:
     id: 45639da1395d
     last_write_checksum: sha1:88ba846f6c1cfe80cd4bd54e582f6fb8fcc5ebcb
@@ -930,12 +930,12 @@ trackedFiles:
     pristine_git_object: f77adb450e4234ae950d22eee28f2e31eac3c0a5
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:25e56f8683b3474f4d3acf791beee4a86832203b
-    pristine_git_object: 77fd134cd08302bb2e20f4e8634833dd9370e3f9
+    last_write_checksum: sha1:c7d801f8484fe75ceed69ee19d44eb418478f1a2
+    pristine_git_object: 0d555e1a12ebdcf945f9fafab181d05f5e95f2f0
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:7c46b3853ddff157ceac1f820d00b5e3e01b9e77
-    pristine_git_object: 19fd5ad475b53e8e78a5556344d3d6ae27b86a69
+    last_write_checksum: sha1:062eb6fa59f514ddd84f219f6d35f67e8ed33d43
+    pristine_git_object: 365d5c98e177ef7a354a2a6b78434b4349dd32c9
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:37d7c366e014366eba8c4cab4831f17954cc6ccb
@@ -962,12 +962,12 @@ trackedFiles:
     pristine_git_object: e1716d57f9654ad233cc6d10cd646fff37aef2d0
   src/funcs/otp-generate-link.ts:
     id: 1d9f6433c3ae
-    last_write_checksum: sha1:c9b700c67324f0f98ff55e763fbf469a94b1f274
-    pristine_git_object: 42b6903e29cedb5dcc5c9b3359791f95f97e6475
+    last_write_checksum: sha1:1fc0537499f58da32b1323ffb40794ccd2c5e466
+    pristine_git_object: 5bb9e38d37992d8743623d7e8160ece763ed7bc5
   src/funcs/otp-request-code.ts:
     id: 90d428cd8420
-    last_write_checksum: sha1:3503aba2c3df5fcd28b9e5bc72525c57b2cf3da6
-    pristine_git_object: 60769f22f3294cb67a584b1f1ba8d1ac18c30827
+    last_write_checksum: sha1:81e292fa12f5619fd4f97d7e273dc91f20548dfe
+    pristine_git_object: 614b6ad614a0afa67cece3ecca3332b353299218
   src/funcs/otp-validate-code.ts:
     id: 64bc4fd232d4
     last_write_checksum: sha1:e9c79daa8ef89a0604bc77c87769ed16861e8d85
@@ -1134,8 +1134,8 @@ trackedFiles:
     pristine_git_object: 0b2543a00780f8844dcd1fbdcbc51a91262d91bc
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:a2db1c1b76c9d130a8614c192adfb10b16ad7a91
-    pristine_git_object: 2a3b4176c3c3c758d9f3349e16441d6de9550099
+    last_write_checksum: sha1:643647600db4cc489e6cdca9c5b048a6fadcdd9d
+    pristine_git_object: d11b2f7d0deb00577c4e33c31d0fdc2260eb531b
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:6cd6208869d929a1b5fc91e4953fc4d48f5813ed
@@ -1210,32 +1210,32 @@ trackedFiles:
     pristine_git_object: 3114f50025263a6ab6f46369d1c1a79e82692a06
   src/models/errors/enterprise-create-instance.ts:
     id: 25797326a769
-    last_write_checksum: sha1:4ce35c1ccca2b60b7151a5d7566df3ba54fa5e19
-    pristine_git_object: dd234bd0c788bf33887378e76bdc5968281af164
+    last_write_checksum: sha1:391ff28d740c0c7c3e034775cff6a4ad88b7962a
+    pristine_git_object: 621c040cd5df171eb7a43961c3bae451a5b6423e
   src/models/errors/enterprise-get-instance-health.ts:
     id: eca336cf1ca1
-    last_write_checksum: sha1:470de206857d96ea9bb72ca9ca2226707f9106c3
-    pristine_git_object: 549ebf394da2d0db481ba985091c9d1c346eefc9
+    last_write_checksum: sha1:95fe369b86a8fdae6d6af263b8c71d7ff1cfcbb6
+    pristine_git_object: e98976855144b6203d06e4b13458d22128b2e852
   src/models/errors/enterprise-not-found-error.ts:
     id: 5b2fba5107a2
-    last_write_checksum: sha1:f336050cc7c4959fc371f1659564931c5a755983
-    pristine_git_object: 89461deaefe7a3a3543dd217ddf56cc239f821cd
+    last_write_checksum: sha1:469b653453ec09bb09cfbe7405572c08b192db67
+    pristine_git_object: bb29cc02e62acb0d7da2163f0aac1e6cdc38cd13
   src/models/errors/enterprise-request-new-qr-code.ts:
     id: b0f18c3d9b17
-    last_write_checksum: sha1:21f1a454eba3dc2e72e3c540a43204553165fd29
-    pristine_git_object: 9d09f24594d20a2bac778257f602a42fa1dfb517
+    last_write_checksum: sha1:2ab8fbd27627ddb1036e5e3607aa7e8649055121
+    pristine_git_object: 54f98e8bca7a836bf789754663083870ec6c0052
   src/models/errors/enterprise-restart-instance.ts:
     id: 15ff8ba05427
-    last_write_checksum: sha1:8722e07dc351353847c06a2351d06d9d60577769
-    pristine_git_object: f1a6cc685840e92d4dedc534a68b28e7d97f6826
+    last_write_checksum: sha1:9814b9bc1c52b09f30a2fc5a6408889549f2a624
+    pristine_git_object: 7fdd36a5b83523f56137b1b0907e7fc8448bc7f8
   src/models/errors/enterprise-validation-error.ts:
     id: 575ac8697272
-    last_write_checksum: sha1:68e70ec908021ebc6b10e6b12d50747cb81e237f
-    pristine_git_object: 1a364378ce1adde45c87a5a12c7ebfb6c9d27a63
+    last_write_checksum: sha1:51d46483a988ad7ac3521768c5ce2225d76abee9
+    pristine_git_object: 70ca9710ff2b0c44aed3dbaa6c7dc5cdb3a05f33
   src/models/errors/error.ts:
     id: b25549ecd884
-    last_write_checksum: sha1:21da0d2cb268d6a4332ec8bd6de77298ff8e52bd
-    pristine_git_object: c4df7856fd625d0b163809c4e9df420b9a1412ed
+    last_write_checksum: sha1:98c246ab2f6956728377fe9d1d29144b1f10c9a7
+    pristine_git_object: 83e1c76196c8b4912656107638045825c41bba65
   src/models/errors/http-client-errors.ts:
     id: 08390231aab8
     last_write_checksum: sha1:f4bd162e1ad77a0be1490fe5b40501e3d76a6e26
@@ -1254,8 +1254,8 @@ trackedFiles:
     pristine_git_object: c67b8b2bb9c8e82689f564a670158ff110931a01
   src/models/errors/not-found-error.ts:
     id: d8810f2bdcab
-    last_write_checksum: sha1:1393b7ac6fce3555eedaf2d97b59fed78c8667f1
-    pristine_git_object: ab783a8dc11c4a350d4069f8767ca6828132e07f
+    last_write_checksum: sha1:9e84f4bff3fcbee034878404402aac6932abc0cf
+    pristine_git_object: 5f6e674c59a636c7b02f1bee4141199cd32d8633
   src/models/errors/response-validation-error.ts:
     id: a6ce701a9571
     last_write_checksum: sha1:226c9bbc7cbc3fda64e65aceff40d4a1471cea47
@@ -1266,24 +1266,24 @@ trackedFiles:
     pristine_git_object: 47a01d8094b8698069183ff095808323adac9575
   src/models/errors/server-error.ts:
     id: 54871fc139f6
-    last_write_checksum: sha1:d0c21138aa4b83dc6b6dbba5da1782f3b37651a5
-    pristine_git_object: 4968247eb077be5cd2fd371af358a2071bf8c859
+    last_write_checksum: sha1:691f31a6f6047e27025f92246717b2b25c64b489
+    pristine_git_object: e26a6cfd4ff2fbaef5b732ec42222835cdbff996
   src/models/errors/validation-error.ts:
     id: 0fd2c27d92e0
-    last_write_checksum: sha1:d877db8ca47a22e0a5fdc8dc238e901a76e8cd9c
-    pristine_git_object: 9f51a94e48a68262b6b03bdfe4808cfcac4852af
+    last_write_checksum: sha1:70b15a31b468445ab11919a0cf42299476cdf189
+    pristine_git_object: b62ddae7ff024bd7b39a8b3a6ecac5e0df13bca7
   src/models/forward-message-request.ts:
     id: c1a69d48fa3e
     last_write_checksum: sha1:d97b865d75f8adee4347816419ab190b8e97d45a
     pristine_git_object: 0af5f91c7cdaf724fe9424bd5deab3e98c3b385c
   src/models/generate-link-request.ts:
     id: e01628ab8bba
-    last_write_checksum: sha1:3cf5f050d2c1f343908de2a8c5976bbad7f3665f
-    pristine_git_object: 2ccd7a2e9157bb62f7b47f5ef937503cac0bce79
+    last_write_checksum: sha1:c2f1f2a05a1a296b57d93c017b978d1e76aee54a
+    pristine_git_object: 66635077a65647ef72af8ac84e914578f42e6c74
   src/models/generate-link-response.ts:
     id: 29e0e7037c4c
-    last_write_checksum: sha1:57882974eececcde8e13e2b40fbe09dc0f12e52a
-    pristine_git_object: 9a375194e5c3765755e44c64ede9fe2c570ed1b7
+    last_write_checksum: sha1:eaee7859239e5bea64aa476d8c419e0e09e3e832
+    pristine_git_object: 164ddef777f35b2e8bbae900a4cec05c7f29b0fc
   src/models/heartbeat.ts:
     id: 9d1c2935cb07
     last_write_checksum: sha1:5414053cff047180d9f9c09f5892f9f53604bb25
@@ -1518,12 +1518,12 @@ trackedFiles:
     pristine_git_object: 9c4829bf8fbd6a830a699af95087f73ee4c986e2
   src/models/request-code-request.ts:
     id: 33f8dea2c5f1
-    last_write_checksum: sha1:d548b944c7e3f44b1a38f71a1a52a2a31a0cb756
-    pristine_git_object: 8dbe300f6601099a8f7472866bcfe21a9aef2270
+    last_write_checksum: sha1:8d36a735df281ba92a5da0e474427e32028f3306
+    pristine_git_object: 766aff45779b1536261fa8fbdb765fed84043383
   src/models/request-code-response.ts:
     id: f28a8b73db2a
-    last_write_checksum: sha1:60d0abc87dd21674b3510412957248a80740d5d9
-    pristine_git_object: 94f8ddda7dd0bb3e6e24b4c947c460581393607a
+    last_write_checksum: sha1:09293c08f2fac5a6939cf286b9ab788f53f26a29
+    pristine_git_object: e4d3482d040cf81aac4469ed227e3876f041652d
   src/models/security.ts:
     id: d90c6c784ca5
     last_write_checksum: sha1:41cf324fc5b2b7033a0c1235b26097a3c54c80fe
@@ -1594,8 +1594,8 @@ trackedFiles:
     pristine_git_object: de990e9c28fdc5a9b0846fa4f6b62864f0b9463b
   src/models/validate-code-response.ts:
     id: b8c35ef5f814
-    last_write_checksum: sha1:0772a823cded85ad242c004ce84583de454e72d5
-    pristine_git_object: 6f55af75eeab3d47ddef69a0f6200e61c93dacad
+    last_write_checksum: sha1:f8d5e39d1c7a4b94caa6e1c10734d7ba7d122b9d
+    pristine_git_object: e4ca08f8cfa7d9dbf7953a77476c2a5227881d39
   src/models/validation-error.ts:
     id: b588017684bc
     last_write_checksum: sha1:6003192352163219ff344a1edfdebbc8d1cdc4d4
@@ -1626,12 +1626,12 @@ trackedFiles:
     pristine_git_object: 5c82fe389f888827f98aa52788b850ef43422e07
   src/sdk/otp.lazy.ts:
     id: 7f7c61c3b186
-    last_write_checksum: sha1:8a055a1cc921fd2ff1bb55e06f5d2293cf095e5c
-    pristine_git_object: 50b3400a8ebbe7b7e098dcf73bc9f0a4a2c89d5c
+    last_write_checksum: sha1:7abd0a8265fd34ec294e22e264866b6713a9c4d9
+    pristine_git_object: 071d216a5b835486064c7797cfed8bf2bd7795aa
   src/sdk/otp.ts:
     id: c5ddafe9080f
-    last_write_checksum: sha1:231d971620e181a4c6f3c0938a7ff6550f53914e
-    pristine_git_object: 05fe4b1a451d65875b27a17fccc8a0678b9f77a1
+    last_write_checksum: sha1:e559f91fc74716128384dbf899dca9ddac501af7
+    pristine_git_object: 1f0e6d7393680b6892b06d1aeaa8303a2e083ab0
   src/sdk/sdk.lazy.ts:
     id: 233f4c752326
     last_write_checksum: sha1:39ab50253b8682e0658d4612139008c17e68364d
@@ -1984,9 +1984,11 @@ examples:
           otpInstance: "{{ instance_id }}"
           otpInstanceId: "{{ instance_id }}"
       requestBody:
-        application/json: {"chatId": "20123456789@c.us", "expires": 1800, "name": "Hypersender", "message": {"prompt": "Send me my Hypersender link", "success": "Here is your link: {link}", "failed": "Login failed, please try again later.", "expired": "The link has been expired, please try another one."}, "callback": {"success": "https://yourdomain.com/callback/success", "failed": "https://yourdomain.com/callback/failed"}}
+        application/json: {"expires": 1800, "name": "Hypersender", "message": {"prompt": "Send me my Hypersender link", "success": "Here is your link: {link}", "failed": "Login failed, please try again later.", "expired": "The link has been expired, please try another one."}, "callback": {"success": "https://yourdomain.com/callback/success", "failed": "https://yourdomain.com/callback/failed"}}
       responses:
         "200":
+          application/json: {}
+        "201":
           application/json: {}
     speakeasy-default-otp-generate-link:
       parameters:
@@ -1994,9 +1996,11 @@ examples:
           otpInstance: "{{ instance_id }}"
           otpInstanceId: "{{ instance_id }}"
       requestBody:
-        application/json: {"chatId": "<id>"}
+        application/json: {"expires": 1800, "name": "<value>", "message": {"prompt": "Send me my login link", "success": "Here is your link: {link}", "failed": "Login failed, please try again later.", "expired": "This link has expired. Please request another one."}, "callback": {"success": "https://murky-middle.info", "failed": "https://crowded-lobster.biz"}}
       responses:
         "200":
+          application/json: {}
+        "201":
           application/json: {}
     response:
       parameters:
@@ -2004,10 +2008,12 @@ examples:
           otpInstance: "{{ instance_id }}"
           otpInstanceId: "{{ instance_id }}"
       requestBody:
-        application/json: {"chatId": "<id>"}
+        application/json: {"expires": 1800, "name": "<value>", "message": {"prompt": "Send me my login link", "success": "Here is your link: {link}", "failed": "Login failed, please try again later.", "expired": "This link has expired. Please request another one."}, "callback": {"success": "https://murky-middle.info", "failed": "https://crowded-lobster.biz"}}
       responses:
         "200":
           application/json: {"success": true, "message": "OTP link request created successfully", "data": {"uuid": "a0b5e14e-95da-4bd4-9e2a-071661244bef", "code": "RDYFQUBX", "chat_id": "20123456789@c.us", "status": "pending", "otp_type": "link", "expires_at": "2025-12-29T18:14:55+00:00", "created_at": "2025-12-29T17:44:55+00:00", "whatsapp_link": "https://wa.me/201553730661?text=Give+me+link+to+login+at+7enkesh+%5BRDYFQUBX%5D+-+DO+NOT+CHANGE+THIS+MESSAGE"}}
+        "201":
+          application/json: {"success": true, "message": "OTP link request created successfully", "data": {"uuid": "a0b5e14e-95da-4bd4-9e2a-071661244bef", "code": "RDYFQUBX", "chat_id": "201553730661@c.us", "status": "pending", "otp_type": "link", "expires_at": "2025-12-29T18:14:55+00:00", "created_at": "2025-12-29T17:44:55+00:00", "whatsapp_link": "https://wa.me/201553730661?text=Give+me+link+to+login+at+7enkesh+%5BRDYFQUBX%5D+-+DO+NOT+CHANGE+THIS+MESSAGE"}}
   otp-requestCode:
     request:
       parameters:
@@ -2019,15 +2025,19 @@ examples:
       responses:
         "200":
           application/json: {}
+        "201":
+          application/json: {}
     speakeasy-default-otp-request-code:
       parameters:
         path:
           otpInstance: "{{ instance_id }}"
           otpInstanceId: "{{ instance_id }}"
       requestBody:
-        application/json: {"chatId": "<id>"}
+        application/json: {"chatId": "<id>", "useLetter": false, "useNumber": true, "allCapital": false, "name": "<value>"}
       responses:
         "200":
+          application/json: {}
+        "201":
           application/json: {}
     response:
       parameters:
@@ -2035,10 +2045,12 @@ examples:
           otpInstance: "{{ instance_id }}"
           otpInstanceId: "{{ instance_id }}"
       requestBody:
-        application/json: {"chatId": "<id>"}
+        application/json: {"chatId": "<id>", "useLetter": false, "useNumber": true, "allCapital": false, "name": "<value>"}
       responses:
         "200":
           application/json: {"success": true, "message": "OTP code generated and message queued successfully", "data": {"uuid": "a0b5df6a-b491-4190-80a5-38d85a2a4836", "chat_id": "20123456789@c.us", "code": "439713", "status": "pending", "otp_type": "code", "expires_at": "2025-12-29T18:09:38+00:00", "created_at": "2025-12-29T17:39:38+00:00"}}
+        "201":
+          application/json: {"success": true, "message": "OTP code generated and message queued successfully", "data": {"uuid": "a0b5df6a-b491-4190-80a5-38d85a2a4836", "chat_id": "20123456789@c.us", "phone_number": "20123456789", "code": "439713", "status": "pending", "otp_type": "code", "expires_at": "2025-12-29T18:09:38+00:00", "created_at": "2025-12-29T17:39:38+00:00"}}
   otp-validateCode:
     request:
       parameters:
@@ -2069,7 +2081,7 @@ examples:
         application/json: {"chatId": "<id>", "code": "<value>"}
       responses:
         "200":
-          application/json: {"success": true, "message": "OTP code validated successfully", "data": {"uuid": "a0b5df6a-b491-4190-80a5-38d85a2a4836", "chat_id": "20123456789@c.us", "status": "validated", "validated_at": "2025-12-29T17:43:36+00:00"}}
+          application/json: {"success": true, "message": "OTP code validated successfully", "data": {"uuid": "a0b5df6a-b491-4190-80a5-38d85a2a4836", "chat_id": "20123456789@c.us", "phone_number": "20123456789", "status": "validated", "validated_at": "2025-12-29T17:43:36+00:00"}}
   reactToMessage:
     Example 1:
       parameters:

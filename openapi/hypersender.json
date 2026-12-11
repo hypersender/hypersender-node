@@ -7240,8 +7240,8 @@
           }
         },
         "responses": {
-          "200": {
-            "description": "Successful response",
+          "201": {
+            "description": "Code created and message queued",
             "content": {
               "application/json": {
                 "schema": {
@@ -7255,6 +7255,7 @@
                       "data": {
                         "uuid": "a0b5df6a-b491-4190-80a5-38d85a2a4836",
                         "chat_id": "20123456789@c.us",
+                        "phone_number": "20123456789",
                         "code": "439713",
                         "status": "pending",
                         "otp_type": "code",
@@ -7329,6 +7330,7 @@
                       "data": {
                         "uuid": "a0b5df6a-b491-4190-80a5-38d85a2a4836",
                         "chat_id": "20123456789@c.us",
+                        "phone_number": "20123456789",
                         "status": "validated",
                         "validated_at": "2025-12-29T17:43:36+00:00"
                       }
@@ -7351,7 +7353,7 @@
     "/otp/v2/{otpInstanceId}/generate-link": {
       "post": {
         "summary": "Generate OTP link",
-        "description": "Generate an OTP link for the chat; returns a short code and a whatsapp link template.",
+        "description": "Generate a WhatsApp OTP link. Whoever sends the prefilled message with the code to your instance gets a verification link, and the success callback receives their phone number.",
         "operationId": "otp-generateLink",
         "x-hidden": true,
         "parameters": [
@@ -7376,7 +7378,6 @@
               "examples": {
                 "request": {
                   "value": {
-                    "chatId": "20123456789@c.us",
                     "expires": 1800,
                     "name": "Hypersender",
                     "message": {
@@ -7396,7 +7397,7 @@
           }
         },
         "responses": {
-          "200": {
+          "201": {
             "description": "Link created",
             "content": {
               "application/json": {
@@ -7411,7 +7412,7 @@
                       "data": {
                         "uuid": "a0b5e14e-95da-4bd4-9e2a-071661244bef",
                         "code": "RDYFQUBX",
-                        "chat_id": "20123456789@c.us",
+                        "chat_id": "201553730661@c.us",
                         "status": "pending",
                         "otp_type": "link",
                         "expires_at": "2025-12-29T18:14:55+00:00",
@@ -9318,7 +9319,11 @@
           }
         },
         "required": [
-          "chatId"
+          "chatId",
+          "name",
+          "useNumber",
+          "useLetter",
+          "allCapital"
         ]
       },
       "ValidateCodeRequest": {
@@ -9339,48 +9344,73 @@
       "GenerateLinkRequest": {
         "type": "object",
         "properties": {
-          "chatId": {
-            "type": "string",
-            "description": "WhatsApp chat ID of the recipient (e.g. 20123456789@c.us)"
-          },
           "expires": {
             "type": "integer",
-            "description": "TTL in seconds"
+            "minimum": 60,
+            "maximum": 3600,
+            "description": "How long the link stays valid, in seconds (60 to 3600)"
           },
           "name": {
-            "type": "string"
+            "type": "string",
+            "maxLength": 255,
+            "description": "Your app or service name, shown in the messages"
           },
           "message": {
             "type": "object",
             "properties": {
               "prompt": {
-                "type": "string"
+                "type": "string",
+                "maxLength": 1000,
+                "description": "The prefilled message the user sends; the code is added after it"
               },
               "success": {
-                "type": "string"
+                "type": "string",
+                "maxLength": 1000,
+                "description": "Reply with the verification link; `{link}` is replaced with it"
               },
               "failed": {
-                "type": "string"
+                "type": "string",
+                "maxLength": 1000
               },
               "expired": {
-                "type": "string"
+                "type": "string",
+                "maxLength": 1000
               }
-            }
+            },
+            "required": [
+              "prompt",
+              "success",
+              "failed",
+              "expired"
+            ]
           },
           "callback": {
             "type": "object",
             "properties": {
               "success": {
-                "type": "string"
+                "type": "string",
+                "format": "uri",
+                "maxLength": 500,
+                "description": "Where the user's browser goes after a successful verification, with `phone_number` added to the query string"
               },
               "failed": {
-                "type": "string"
+                "type": "string",
+                "format": "uri",
+                "maxLength": 500,
+                "description": "Where the user's browser goes when verification fails, with `reason` (`already_used` or `expired`) added to the query string"
               }
-            }
+            },
+            "required": [
+              "success",
+              "failed"
+            ]
           }
         },
         "required": [
-          "chatId"
+          "expires",
+          "name",
+          "message",
+          "callback"
         ]
       },
       "RequestCodeResponse": {
@@ -9400,6 +9430,10 @@
               },
               "chat_id": {
                 "type": "string"
+              },
+              "phone_number": {
+                "type": "string",
+                "description": "The recipient's phone number in digits. For a WhatsApp chat ID that is a LID (`...@lid`), Hypersender looks the number up and returns the LID itself when WhatsApp does not share it. For an SMS instance it is the `chatId` you sent."
               },
               "code": {
                 "type": "string"
@@ -9440,6 +9474,10 @@
               "chat_id": {
                 "type": "string"
               },
+              "phone_number": {
+                "type": "string",
+                "description": "The recipient's phone number in digits. For a WhatsApp chat ID that is a LID (`...@lid`), Hypersender looks the number up and returns the LID itself when WhatsApp does not share it. For an SMS instance it is the `chatId` you sent."
+              },
               "status": {
                 "type": "string"
               },
@@ -9470,7 +9508,8 @@
                 "type": "string"
               },
               "chat_id": {
-                "type": "string"
+                "type": "string",
+                "description": "Your instance's own WhatsApp chat ID: the number the user sends the code to"
               },
               "status": {
                 "type": "string"
