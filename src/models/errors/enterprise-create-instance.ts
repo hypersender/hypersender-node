@@ -48,10 +48,12 @@ export const EnterpriseCreateInstanceTooManyRequestsError$inboundSchema:
           body$: z.string(),
         }),
         z.transform((v) => {
-          return new EnterpriseCreateInstanceTooManyRequestsError(v, {
-            request: v.request$,
-            response: v.response$,
-            body: v.body$,
+          const { request$, response$, body$, ...data } = v;
+
+          return new EnterpriseCreateInstanceTooManyRequestsError(data, {
+            request: request$,
+            response: response$,
+            body: body$,
           });
         }),
       )

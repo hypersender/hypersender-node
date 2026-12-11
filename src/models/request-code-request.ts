@@ -21,7 +21,7 @@ export type RequestCodeRequest = {
   /**
    * Name to show in messages
    */
-  name?: string | undefined;
+  name: string;
   /**
    * TTL in seconds
    */
@@ -32,10 +32,10 @@ export type RequestCodeRequest = {
 export type RequestCodeRequest$Outbound = {
   chatId: string;
   length?: number | undefined;
-  useLetter?: boolean | undefined;
-  useNumber?: boolean | undefined;
-  allCapital?: boolean | undefined;
-  name?: string | undefined;
+  useLetter: boolean;
+  useNumber: boolean;
+  allCapital: boolean;
+  name: string;
   expires?: number | undefined;
 };
 
@@ -47,10 +47,10 @@ export const RequestCodeRequest$outboundSchema: z.ZodMiniType<
   z.object({
     chatId: z.string(),
     length: z.optional(z.int()),
-    useLetter: z.optional(z.boolean()),
-    useNumber: z.optional(z.boolean()),
-    allCapital: z.optional(z.boolean()),
-    name: z.optional(z.string()),
+    useLetter: z._default(z.boolean(), false),
+    useNumber: z._default(z.boolean(), true),
+    allCapital: z._default(z.boolean(), false),
+    name: z.string(),
     expires: z.optional(z.int()),
   })
 );

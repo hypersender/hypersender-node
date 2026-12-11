@@ -101,7 +101,7 @@ export class Otp extends ClientSDK {
    * Generate OTP link
    *
    * @remarks
-   * Generate an OTP link for the chat; returns a short code and a whatsapp link template.
+   * Generate a WhatsApp OTP link. Whoever sends the prefilled message with the code to your instance gets a verification link, and the success callback receives their phone number.
    */
   async generateLink(
     request: models.GenerateLinkRequest,

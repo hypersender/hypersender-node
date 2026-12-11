@@ -39,10 +39,12 @@ export const ServerError$inboundSchema: z.ZodMiniType<ServerError, unknown> =
         body$: z.string(),
       }),
       z.transform((v) => {
-        return new ServerError(v, {
-          request: v.request$,
-          response: v.response$,
-          body: v.body$,
+        const { request$, response$, body$, ...data } = v;
+
+        return new ServerError(data, {
+          request: request$,
+          response: response$,
+          body: body$,
         });
       }),
     )

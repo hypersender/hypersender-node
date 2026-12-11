@@ -1,10 +1,10 @@
-speakeasyVersion: 1.811.0
+speakeasyVersion: 1.814.2
 sources: {}
 targets:
     hypersender:
         source: Hypersender WhatsApp API Docs
         codeSamplesNamespace: hypersender-whats-app-api-docs-typescript-code-samples
-        codeSamplesRevisionDigest: sha256:5612020377b05f351e34a18f5e8619f340d07a6a45a03c39dda8ed92f8265596
+        codeSamplesRevisionDigest: sha256:9a62044433daf7f7c38ab47239c9d52b3d4118cf4de26c5f31af7657cdd58b0d
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest

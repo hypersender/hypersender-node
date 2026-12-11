@@ -30,7 +30,7 @@ import { Result } from "../types/fp.js";
  * Generate OTP link
  *
  * @remarks
- * Generate an OTP link for the chat; returns a short code and a whatsapp link template.
+ * Generate a WhatsApp OTP link. Whoever sends the prefilled message with the code to your instance gets a verification link, and the success callback receives their phone number.
  *
  * If set, this operation will use {@link Security.otpApiKey} from the global security.
  */
@@ -166,7 +166,7 @@ async function $do(
     | UnexpectedClientError
     | SDKValidationError
   >(
-    M.json(200, models.GenerateLinkResponse$inboundSchema),
+    M.json(201, models.GenerateLinkResponse$inboundSchema),
     M.fail("4XX"),
     M.fail("5XX"),
   )(response, req);
