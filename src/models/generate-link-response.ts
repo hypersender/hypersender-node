@@ -13,6 +13,9 @@ import { SDKValidationError } from "./errors/sdk-validation-error.js";
 export type GenerateLinkResponseData = {
   uuid?: string | undefined;
   code?: string | undefined;
+  /**
+   * Your instance's own WhatsApp chat ID: the number the user sends the code to
+   */
   chatId?: string | undefined;
   status?: string | undefined;
   otpType?: string | undefined;

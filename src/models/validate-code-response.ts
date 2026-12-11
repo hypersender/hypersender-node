@@ -13,6 +13,10 @@ import { SDKValidationError } from "./errors/sdk-validation-error.js";
 export type ValidateCodeResponseData = {
   uuid?: string | undefined;
   chatId?: string | undefined;
+  /**
+   * The recipient's phone number in digits. For a WhatsApp chat ID that is a LID (`...@lid`), Hypersender looks the number up and returns the LID itself when WhatsApp does not share it. For an SMS instance it is the `chatId` you sent.
+   */
+  phoneNumber?: string | undefined;
   status?: string | undefined;
   validatedAt?: Date | undefined;
 };
@@ -32,12 +36,14 @@ export const ValidateCodeResponseData$inboundSchema: z.ZodMiniType<
     z.object({
       uuid: types.optional(types.string()),
       chat_id: types.optional(types.string()),
+      phone_number: types.optional(types.string()),
       status: types.optional(types.string()),
       validated_at: types.optional(types.date()),
     }),
     z.transform((v) => {
       return remap$(v, {
         "chat_id": "chatId",
+        "phone_number": "phoneNumber",
         "validated_at": "validatedAt",
       });
     }),

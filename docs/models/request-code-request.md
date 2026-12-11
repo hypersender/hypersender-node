@@ -7,6 +7,7 @@ import { RequestCodeRequest } from "hypersender-node/models";
 
 let value: RequestCodeRequest = {
   chatId: "<id>",
+  name: "<value>",
 };
 ```
 
@@ -19,5 +20,5 @@ let value: RequestCodeRequest = {
 | `useLetter`                              | *boolean*                                | :heavy_minus_sign:                       | N/A                                      |
 | `useNumber`                              | *boolean*                                | :heavy_minus_sign:                       | N/A                                      |
 | `allCapital`                             | *boolean*                                | :heavy_minus_sign:                       | N/A                                      |
-| `name`                                   | *string*                                 | :heavy_minus_sign:                       | Name to show in messages                 |
+| `name`                                   | *string*                                 | :heavy_check_mark:                       | Name to show in messages                 |
 | `expires`                                | *number*                                 | :heavy_minus_sign:                       | TTL in seconds                           |

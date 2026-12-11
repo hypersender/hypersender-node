@@ -7,37 +7,48 @@ import * as z from "zod/v4-mini";
 import { lazySchema as lazySchema$ } from "../lib/schemas.js";
 
 export type GenerateLinkRequestMessage = {
+  /**
+   * The prefilled message the user sends; the code is added after it
+   */
   prompt?: string | undefined;
+  /**
+   * Reply with the verification link; `{link}` is replaced with it
+   */
   success?: string | undefined;
   failed?: string | undefined;
   expired?: string | undefined;
 };
 
 export type Callback = {
-  success?: string | undefined;
-  failed?: string | undefined;
+  /**
+   * Where the user's browser goes after a successful verification, with `phone_number` added to the query string
+   */
+  success: string;
+  /**
+   * Where the user's browser goes when verification fails, with `reason` (`already_used` or `expired`) added to the query string
+   */
+  failed: string;
 };
 
 export type GenerateLinkRequest = {
   /**
-   * WhatsApp chat ID of the recipient (e.g. 20123456789@c.us)
-   */
-  chatId: string;
-  /**
-   * TTL in seconds
+   * How long the link stays valid, in seconds (60 to 3600)
    */
   expires?: number | undefined;
-  name?: string | undefined;
-  message?: GenerateLinkRequestMessage | undefined;
-  callback?: Callback | undefined;
+  /**
+   * Your app or service name, shown in the messages
+   */
+  name: string;
+  message: GenerateLinkRequestMessage;
+  callback: Callback;
 };
 
 /** @internal */
 export type GenerateLinkRequestMessage$Outbound = {
-  prompt?: string | undefined;
-  success?: string | undefined;
-  failed?: string | undefined;
-  expired?: string | undefined;
+  prompt: string;
+  success: string;
+  failed: string;
+  expired: string;
 };
 
 /** @internal */
@@ -46,10 +57,13 @@ export const GenerateLinkRequestMessage$outboundSchema: z.ZodMiniType<
   GenerateLinkRequestMessage
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
-    prompt: z.optional(z.string()),
-    success: z.optional(z.string()),
-    failed: z.optional(z.string()),
-    expired: z.optional(z.string()),
+    prompt: z._default(z.string(), "Send me my login link"),
+    success: z._default(z.string(), "Here is your link: {link}"),
+    failed: z._default(z.string(), "Login failed, please try again later."),
+    expired: z._default(
+      z.string(),
+      "This link has expired. Please request another one.",
+    ),
   })
 );
 
@@ -63,8 +77,8 @@ export function generateLinkRequestMessageToJSON(
 
 /** @internal */
 export type Callback$Outbound = {
-  success?: string | undefined;
-  failed?: string | undefined;
+  success: string;
+  failed: string;
 };
 
 /** @internal */
@@ -73,8 +87,8 @@ export const Callback$outboundSchema: z.ZodMiniType<
   Callback
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
-    success: z.optional(z.string()),
-    failed: z.optional(z.string()),
+    success: z.string(),
+    failed: z.string(),
   })
 );
 
@@ -84,11 +98,10 @@ export function callbackToJSON(callback: Callback): string {
 
 /** @internal */
 export type GenerateLinkRequest$Outbound = {
-  chatId: string;
-  expires?: number | undefined;
-  name?: string | undefined;
-  message?: GenerateLinkRequestMessage$Outbound | undefined;
-  callback?: Callback$Outbound | undefined;
+  expires: number;
+  name: string;
+  message: GenerateLinkRequestMessage$Outbound;
+  callback: Callback$Outbound;
 };
 
 /** @internal */
@@ -97,13 +110,10 @@ export const GenerateLinkRequest$outboundSchema: z.ZodMiniType<
   GenerateLinkRequest
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
-    chatId: z.string(),
-    expires: z.optional(z.int()),
-    name: z.optional(z.string()),
-    message: z.optional(
-      z.lazy(() => GenerateLinkRequestMessage$outboundSchema),
-    ),
-    callback: z.optional(z.lazy(() => Callback$outboundSchema)),
+    expires: z._default(z.int(), 1800),
+    name: z.string(),
+    message: z.lazy(() => GenerateLinkRequestMessage$outboundSchema),
+    callback: z.lazy(() => Callback$outboundSchema),
   })
 );
 
