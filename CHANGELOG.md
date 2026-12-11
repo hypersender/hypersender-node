@@ -2,11 +2,13 @@
 
 All notable changes to `hypersender-node` will be documented in this file.
 
-## Unreleased
+## v1.1.0 - 2026-12-11
 
 * `otp.requestCode` now sends `useNumber`, `useLetter` and `allCapital` by default (true, false and false), so you can leave them out. `name` is now required. Without these fields the API rejects the request with a 422 error.
 * `otp.generateLink` now sends `expires` (1800) and a default text for any message you leave out, so `message: {}` is enough. `name` and both `callback` URLs are now required, and `chatId` is gone because the API doesn't use it: whoever sends the prefilled message gets verified.
 * OTP responses are typed as `201`, matching the API.
+
+**Full Changelog**: https://github.com/hypersender/hypersender-node/compare/v1.0.2...v1.1.0
 
 ## v1.0.2 - 2026-11-30
 
