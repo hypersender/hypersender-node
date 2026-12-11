@@ -55,10 +55,12 @@ export const ValidationError$inboundSchema: z.ZodMiniType<
       body$: z.string(),
     }),
     z.transform((v) => {
-      return new ValidationError(v, {
-        request: v.request$,
-        response: v.response$,
-        body: v.body$,
+      const { request$, response$, body$, ...data } = v;
+
+      return new ValidationError(data, {
+        request: request$,
+        response: response$,
+        body: body$,
       });
     }),
   )

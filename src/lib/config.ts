@@ -79,6 +79,6 @@ export const SDK_METADATA = {
   language: "typescript",
   openapiDocVersion: "2.0.0",
   sdkVersion: "1.0.2",
-  genVersion: "2.968.1",
-  userAgent: "speakeasy-sdk/typescript 1.0.2 2.968.1 2.0.0 hypersender-node",
+  genVersion: "2.970.2",
+  userAgent: "speakeasy-sdk/typescript 1.0.2 2.970.2 2.0.0 hypersender-node",
 } as const;

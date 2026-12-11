@@ -41,10 +41,12 @@ export const NotFoundError$inboundSchema: z.ZodMiniType<
       body$: z.string(),
     }),
     z.transform((v) => {
-      return new NotFoundError(v, {
-        request: v.request$,
-        response: v.response$,
-        body: v.body$,
+      const { request$, response$, body$, ...data } = v;
+
+      return new NotFoundError(data, {
+        request: request$,
+        response: response$,
+        body: body$,
       });
     }),
   )
