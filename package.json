@@ -10,7 +10,7 @@
     "whatsapp-api",
     "sdk"
   ],
-  "homepage": "https://hypersender.com",
+  "homepage": "https://hypersender.com/en/sdks",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/hypersender/hypersender-node.git"

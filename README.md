@@ -22,6 +22,13 @@ npm install hypersender-node
 
 You can find the official documentation at [Hypersender Node SDK Documentation](https://docs.hypersender.com/v2/packages-and-sdks/node/installation).
 
+## Resources
+
+- [WhatsApp OTP API](https://hypersender.com/en/uses/whatsapp-otp) — send and verify one-time passcodes over WhatsApp
+- [Baileys vs Managed WhatsApp API](https://hypersender.com/en/blog/baileys-whatsapp) — when to self-host vs use a managed API
+- [All Hypersender SDKs](https://hypersender.com/en/sdks) — Node.js, Python, Go, Laravel, and Rust
+- [Pricing](https://hypersender.com/en/whatsapp-api-pricing) — flat monthly rate per number, unlimited messages
+
 ## Changelog
 
 Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed recently.
